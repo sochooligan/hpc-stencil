@@ -1,0 +1,122 @@
+{
+  "_status": "draft",
+  "_note": "Draft for the private verifier-side task package. Not part of the agent-visible package. Do not publish as-is.",
+  "_freeze_todo": [
+    "agent_image and verifier_image digests (build and freeze both images)",
+    "exact compiler version, verifier CPU model, and microarchitecture",
+    "verifier_timeout_sec from measured p95 x 1.5-2.0, per split",
+    "train_timeout_sec and max_train_calls",
+    "anchors.json sha256 after calibration is frozen (frozen=true)",
+    "eval instance count and tier sizes from the frozen manifest"
+  ],
+  "task_id": "hpc-stencil",
+  "version": "1.0",
+  "title": "Optimize a 2D explicit stencil (serial C++17)",
+  "description": "Speed up a correct serial 2D five-point stencil implementation in five whitelisted C++17 files while preserving numerical correctness and output format.",
+  "category": "hpc/performance-optimization",
+  "difficulty": "hard",
+  "tags": [
+    "c++17",
+    "stencil",
+    "serial",
+    "performance",
+    "hpc",
+    "optimization"
+  ],
+  "source": "self-generated implementation; physical model and boundary/source semantics informed by an upstream project",
+  "acquisition_mode": "self-generated",
+  "upstream": {
+    "repo": "https://github.com/yuhc/gpu-rodinia",
+    "commit": "9c10d3ea16ddba2ba057cc3951a9efc4c2cc18a4",
+    "code_copied": false,
+    "note": "Used only for provenance of the physical model and boundary/source semantics; no source code copied."
+  },
+  "license": {
+    "self_holder": "Alibaba Group Holding Limited",
+    "self_terms": "Copyright (c) 2026; use limited to Qwen post-training and internal evaluation.",
+    "upstream": "BSD-style (University of Virginia, 2008-2011) with non-endorsement; retained in NOTICE."
+  },
+  "files": [
+    {
+      "path": "src/w1_io.cpp",
+      "role": "driver, argument parsing, and file I/O (W1)",
+      "editable": true,
+      "bytes": 1609,
+      "sha256": "15ca4627c4baab85085f1c5110d7d15e2a13628add822d07b0d584eaa3bd1459"
+    },
+    {
+      "path": "src/w2_layout.cpp",
+      "role": "allocation and layout conversion (W2)",
+      "editable": true,
+      "bytes": 961,
+      "sha256": "49abe1f4a627da44a110e8b78e0164344df0c2669e6efb008d8adaabe8ebf1e5"
+    },
+    {
+      "path": "src/w3_stencil.cpp",
+      "role": "stencil kernel (W3)",
+      "editable": true,
+      "bytes": 801,
+      "sha256": "50cc0b95198acb67d96d678950c38f894770301c6b6cd5a07213776c97f3bd4f"
+    },
+    {
+      "path": "src/w4_boundary.cpp",
+      "role": "boundary conditions and power handling (W4)",
+      "editable": true,
+      "bytes": 2178,
+      "sha256": "7d5fd6f42a8108b5096f3de1d65e12eb7f98a043820e23b49be479704742237c"
+    },
+    {
+      "path": "src/w5_temporal.cpp",
+      "role": "time stepping and buffer management (W5)",
+      "editable": true,
+      "bytes": 603,
+      "sha256": "1aee847a304f5bce6ee7ce104ce87c49d2363be0dfca33fa22bd44b93752cc96"
+    }
+  ],
+  "agent_image": null,
+  "verifier_image": null,
+  "compiler": "g++ 16.2.1 (local prototype; freeze exact version)",
+  "cpu": "Intel Core i5-4278U (local prototype; freeze verifier CPU)",
+  "flags": "-O2 -std=c++17",
+  "march": "none",
+  "limits": {
+    "cpus": 2,
+    "memory_mb": 2048,
+    "storage_mb": 10240
+  },
+  "timeouts": {
+    "verifier_timeout_sec": null,
+    "train_timeout_sec": null
+  },
+  "max_train_calls": null,
+  "anchors": {
+    "path": "tests/anchors.json",
+    "sha256": null,
+    "frozen": false
+  },
+  "eval_split": {
+    "instances": 30,
+    "per_tier": 10,
+    "tiers": [
+      "small",
+      "medium",
+      "large"
+    ]
+  },
+  "dedup_scope": "current batch only",
+  "public_solution_risk": "Known public candidate solutions exist for this workload; none are referenced by this package.",
+  "verifier": {
+    "environment_mode": "separate",
+    "environment": {
+      "network": "disabled",
+      "run_as_uid": 65532
+    }
+  },
+  "artifacts": [
+    {
+      "path": "artifacts/",
+      "mode": "replay-body",
+      "max_bytes": 1048576
+    }
+  ]
+}

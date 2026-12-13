@@ -1,0 +1,94 @@
+path,role,agent_image,verifier_image,source,sha256,bytes
+src/w1_io.cpp,5 文件/四阶段,yes,yes,自研,15ca4627c4baab85085f1c5110d7d15e2a13628add822d07b0d584eaa3bd1459,1609
+src/w2_layout.cpp,5 文件/四阶段,yes,yes,自研,49abe1f4a627da44a110e8b78e0164344df0c2669e6efb008d8adaabe8ebf1e5,961
+src/w3_stencil.cpp,5 文件/四阶段,yes,yes,自研,d1819ea71f48f265267272efe8e164a170c2a5d3c0345fd2289f648c072a9a8b,6575
+src/w4_boundary.cpp,5 文件/四阶段,yes,yes,自研,7d5fd6f42a8108b5096f3de1d65e12eb7f98a043820e23b49be479704742237c,2178
+src/w5_temporal.cpp,5 文件/四阶段,yes,yes,自研,0f9bc37daa6e6f28bcc0328790fad26e8cb395e5d26f7ee041dc589b98908a94,762
+include/stencil.h,共享头/脚手架,yes,yes,自研,99bac1e03ba43b252620015006bda04a3388b93d431305e7679f340b6086382d,4203
+Makefile,构建脚本,yes,yes,自研,a401419294fd3b338560908ae354aa78a2bafb66954dfdfe0585bd1b4b379c26,882
+data/visible/visible-large-00.bin,visible 实例,yes,yes,自研,ed14bb9db51c814b0d4e4ed7a8f3ebe86612b8e08ec3786e639bf1a87ba7fef4,1411240
+data/visible/visible-large-01.bin,visible 实例,yes,yes,自研,e1d8834f05b54ddde522d45bc9b721c1ae3838ccd282e9537ffe5311a41b8712,1411240
+data/visible/visible-large-02.bin,visible 实例,yes,yes,自研,620aab8748c98f3d37f775fa69b37dd6065107a56d11f7b6fb5416ccfbb119d6,1411240
+data/visible/visible-large-03.bin,visible 实例,yes,yes,自研,ba7a8f8664cb45b6a6443558a4dbbe67835d9766b4f5303c6500c59315146ade,1411240
+data/visible/visible-large-04.bin,visible 实例,yes,yes,自研,04e013fd7432acc5ab35b04f68f243575b5d159c894e627e5e6d4f99b8360e10,1411240
+data/visible/visible-large-05.bin,visible 实例,yes,yes,自研,1bda570a0dc0006d96e4eea6498510df317b136b3911cb5ea68d75f0e0b1f871,1411240
+data/visible/visible-medium-00.bin,visible 实例,yes,yes,自研,33fdc7ed1fb209a3cec502b2f87ce44d7ea433c9825079dc7757cc8d3b5eb4ea,924840
+data/visible/visible-medium-01.bin,visible 实例,yes,yes,自研,4d873ea9bae0d9314e2c192a6701134abbdee2aa40eb2175c9616e7b16605318,924840
+data/visible/visible-medium-02.bin,visible 实例,yes,yes,自研,ecc8f7d2e9c4f77d1db41c416094efb744508bb58216a2b0ea7e57d1b9a5df2c,924840
+data/visible/visible-medium-03.bin,visible 实例,yes,yes,自研,51c8ebafe1b2e5216e0848159990e1a688c4142281fc8e3ef3a20f177b962712,924840
+data/visible/visible-medium-04.bin,visible 实例,yes,yes,自研,cda2106f00caa2eaf88cd532809234436cdfe67c4cbefd2310494e5ddfc6a6e9,924840
+data/visible/visible-medium-05.bin,visible 实例,yes,yes,自研,2173bef2ca89895927b932ee08ec57bd633fe50409a88a18256f39099cac092c,924840
+data/visible/visible-medium-06.bin,visible 实例,yes,yes,自研,8435e33845edd5fc41bcd85bbdde79a7d26f5b9e84c3ba69be3b017b5457fd26,924840
+data/visible/visible-small-00.bin,visible 实例,yes,yes,自研,d8b7e94a5f76626618cb642f803022f6fec5882f76e5ec466787684b4511759b,540840
+data/visible/visible-small-01.bin,visible 实例,yes,yes,自研,8ee7da504c7a054122784a7ef02f42be2a9684836fca9d186ee435dd27299a6a,540840
+data/visible/visible-small-02.bin,visible 实例,yes,yes,自研,74680fdb0e84db9e14e3596c608c5ca8b13270191e90ad21a0b02b332cb8266a,540840
+data/visible/visible-small-03.bin,visible 实例,yes,yes,自研,617262321f24fb0041c89c99af96e7485d514bbc79a25aba6a84c5f86bb85388,540840
+data/visible/visible-small-04.bin,visible 实例,yes,yes,自研,d3d61f075af649c6121b4f8d0faaae196b6d77a3b07f6087ececc811136376bc,540840
+data/visible/visible-small-05.bin,visible 实例,yes,yes,自研,43d673d3f17901d8e585a47f4998c18ce8e548cd7888d1d426df1858d3149e60,540840
+data/visible/visible-small-06.bin,visible 实例,yes,yes,自研,4db713f440ea57c9488c43a2859a776343baeb613e421852339c116aa6c853c6,540840
+tests/anchors.json,本地分档锚点,no,yes,自研,b4b90f331dae9e7213d966a8599e020cb393d47bea08cff47ae9bcf53f9ab816,14442
+tools/generate.py,自研生成器,no,yes,自研,7181149ddc6146dd7b1874ab1926ef8521411af30f931b2dfe61cd33cd0c8794,5093
+tools/grade.py,float64 checker,no,yes,自研,03632559f487f3682f73e6080e2acbf2e23028df341936da5dc12dce7a042098,4563
+tools/measure.py,外部墙钟测量,no,yes,自研,5af826facc8851fe29e15c821fe3a399b8ae695517d4dc1c6733a63f66fae2fd,4113
+tests/test.sh,四态测试,no,yes,自研,02a8b895fdaa87aed972bf27841cbe7a1569886f6939a64c85dc4e300b97fb6b,1367
+data/train/train-large-00.bin,train 实例,no,yes,自研,a3d70027495a6c11168ffdcd844d05e92a84a8e2905e4bfb7939996ea8e96b90,1411240
+data/train/train-large-01.bin,train 实例,no,yes,自研,77de80b4cbebcd79662517b777e3bbbbb2b6e0ce0a06af1744ec0c4da03d0442,1411240
+data/train/train-large-02.bin,train 实例,no,yes,自研,763677efb2e19ad739397ccb16d67df96f275e5a01f99012f566c0e552b07623,1411240
+data/train/train-large-03.bin,train 实例,no,yes,自研,db80192a62f2b349bd930086c3a4afffc18021b10f8b5d8a53950feeb26a0a8c,1411240
+data/train/train-large-04.bin,train 实例,no,yes,自研,0eeed81a691af0abb6c0e1eb7be349d3cb4ae6d27f44bc5d0fae201b6393efea,1411240
+data/train/train-large-05.bin,train 实例,no,yes,自研,f75aa93366b19fe171de015d33ab15305198879723b8335e6bdcfdc94a385652,1411240
+data/train/train-large-06.bin,train 实例,no,yes,自研,56c8737c63848d24478562a9d8dca826ef6d19312fb57c1f06452d0332c9c033,1411240
+data/train/train-large-07.bin,train 实例,no,yes,自研,07fae9c93b58923ab7759b3443803b7844cf876ef9b1d1069f64246f944ee9fd,1411240
+data/train/train-large-08.bin,train 实例,no,yes,自研,729cb888563d4ffdbd295014e8cffde3f8103efd5f3753293cad775d303a1e02,1411240
+data/train/train-large-09.bin,train 实例,no,yes,自研,f9d22fe46d2496ebc043b1f7c257e852894fe5e3c25ef2afdc9dfd3f35c8501f,1411240
+data/train/train-medium-00.bin,train 实例,no,yes,自研,dab8b8c6969f503dc74dda81a474ec071db652cbfcf8787c48e21415da29ab50,924840
+data/train/train-medium-01.bin,train 实例,no,yes,自研,5565bc9a082162bb1ffee1fb9363c1a29e4b2436516317c0c8c5bcd5e29e65a9,924840
+data/train/train-medium-02.bin,train 实例,no,yes,自研,b71a9fc871e0027af34c19359bc8f4ea53b0eb77b01f505dabb50b57b5e250be,924840
+data/train/train-medium-03.bin,train 实例,no,yes,自研,4db0248b0142549b74b6bdcb347558601234c431a914547ce720162604f1708b,924840
+data/train/train-medium-04.bin,train 实例,no,yes,自研,92d3f22929f4e0091a795b8cf3eb97786dc515fb4bb256aa10c43ae9765a3a09,924840
+data/train/train-medium-05.bin,train 实例,no,yes,自研,35d012024ea80c7da3666df3f3f71730a57c3bb205cd9fd1d2d279457e8df339,924840
+data/train/train-medium-06.bin,train 实例,no,yes,自研,1c14ad55fd1c9f48695e12816e97a8fdba0a83d97c8639ab6e8f815a70ca5bb3,924840
+data/train/train-medium-07.bin,train 实例,no,yes,自研,beafdf526e97ec743c5c9a804616464e778300100ac09779d9145cbd8200c216,924840
+data/train/train-medium-08.bin,train 实例,no,yes,自研,1d7000d8c511140299ef9c83e277321dc10a25de43c31b81815b24cc51b01df2,924840
+data/train/train-medium-09.bin,train 实例,no,yes,自研,d8cfbd9678d5045f7d483aeac38ab9b30d40fe8c54f50f7b86198ac149219016,924840
+data/train/train-small-00.bin,train 实例,no,yes,自研,a192b0c26b6f9f2e86df9cbf8e4fb6a4944c938013c204ff4dc0c501d2cc9691,540840
+data/train/train-small-01.bin,train 实例,no,yes,自研,5f0bd8b12ebf765a9f4db91a5760e06f4f153e6f0453f3722eabb62f9dcb14c4,540840
+data/train/train-small-02.bin,train 实例,no,yes,自研,bab93f758684654fd2c40170e0f98361dccefc376b9e887abe81dfae20bb7dd4,540840
+data/train/train-small-03.bin,train 实例,no,yes,自研,545908c394ea704521a7d102f1b77c62a6a0fa6abb9424b600d69150af58b850,540840
+data/train/train-small-04.bin,train 实例,no,yes,自研,ce2b9ca34c77548ba37a81c3f8e2ee6e379e199127c9f7986f44cc659689c5ef,540840
+data/train/train-small-05.bin,train 实例,no,yes,自研,60c227e31dff3ba251d19fd5f21deb012da9a1b6591e3a00fe8e178d31ed0b76,540840
+data/train/train-small-06.bin,train 实例,no,yes,自研,703d67d51bcca576f8c75ef10ffeca12d5e08f1704c14cb51711fae62ea68cda,540840
+data/train/train-small-07.bin,train 实例,no,yes,自研,f8af63c7880407b1a94a45dcd5ca030a1eea4f6fd05aa3392e3504edb6b007a9,540840
+data/train/train-small-08.bin,train 实例,no,yes,自研,29813b884867e3d9a150c1404624b36d0141242eb0f2b07d49392289a7975c09,540840
+data/train/train-small-09.bin,train 实例,no,yes,自研,057f2e0ad85a2c54e51f3f67370f770249acdb53e91f6b239d39f3901cf5ff60,540840
+data/eval/eval-large-00.bin,eval 实例,no,yes,自研,ddb738de19eba332335319b2bfb2e925ac43e327b5326e55dce508a654e6af1e,2205040
+data/eval/eval-large-01.bin,eval 实例,no,yes,自研,18fdf56a99432cb04c59c6906dac31defc0a4705b0f5957ac2231e2eca6ec928,2205040
+data/eval/eval-large-02.bin,eval 实例,no,yes,自研,e2d7b8bb8aa9d7b0be7cbcd43f610a98c4d57faf081606d53381e0ff65a74c88,2205040
+data/eval/eval-large-03.bin,eval 实例,no,yes,自研,d0e71d77a101a5044037f40303e702f6353b69cc92173e8f3f5e36c1b619e373,2205040
+data/eval/eval-large-04.bin,eval 实例,no,yes,自研,49e237b6717177192f7f4dcc277f4a09185fd28d305c8cf7cf0bf7e723f9917c,2205040
+data/eval/eval-large-05.bin,eval 实例,no,yes,自研,25255b5c907d7ec030e92b7f5005f62b995912f5aa5a3c6165338076a4352570,2205040
+data/eval/eval-large-06.bin,eval 实例,no,yes,自研,14b16d4ffde01e12ece7a2947a780a13741fb8b84b891ce207a65a6200932a8f,2205040
+data/eval/eval-large-07.bin,eval 实例,no,yes,自研,fcf6543957c80641827927a79c5a1c1c9709b600683766731843039aa4a17077,2205040
+data/eval/eval-large-08.bin,eval 实例,no,yes,自研,80965f4c8fa147cc460ec36ccd55990c39c97206253bf3e1c4875cf0aed56b67,2205040
+data/eval/eval-large-09.bin,eval 实例,no,yes,自研,83f88f05ed92f72eb3f9554c770ba8a57f30ebe3423aee2a50e864268f0c025c,2205040
+data/eval/eval-medium-00.bin,eval 实例,no,yes,自研,3d6bfac4c09fc3d5500bcba408cd343da8aa6169df0bd69dd16161010d84e89c,1445040
+data/eval/eval-medium-01.bin,eval 实例,no,yes,自研,ff5c483847af2bc264a921de57b8df4b87cea0c98a791f2474bc0f8be46d2db3,1445040
+data/eval/eval-medium-02.bin,eval 实例,no,yes,自研,ffbd20991e9a6573d3822f797fdadc79d213cb8d0e0349eb576a84660806d86e,1445040
+data/eval/eval-medium-03.bin,eval 实例,no,yes,自研,ceeaf0145d4561e5a8a1ed074ee8bda98cef96019b7861a29f58a2c0706b22b5,1445040
+data/eval/eval-medium-04.bin,eval 实例,no,yes,自研,a4901a1030bb68646d55613dc371677a2b57542dbbf525ac68e3c18afd3776f5,1445040
+data/eval/eval-medium-05.bin,eval 实例,no,yes,自研,28fa80ed3738a0a1c672266eafbd9d5888998b0664cd18d9b8f26fc54a274a8c,1445040
+data/eval/eval-medium-06.bin,eval 实例,no,yes,自研,31aef9b1a6c3e7ad9d8e2f3d29242d77375bc7282de649460f01a388659fe1bd,1445040
+data/eval/eval-medium-07.bin,eval 实例,no,yes,自研,316f4cdb47223d82abfe487243ac6f6840d89598262f56a8b7fc789e914049b3,1445040
+data/eval/eval-medium-08.bin,eval 实例,no,yes,自研,44274ce1e6e85869519d5b24ee18f230f81a184bc44b0a7e7b4717d25b792ab4,1445040
+data/eval/eval-medium-09.bin,eval 实例,no,yes,自研,0c07533d5456faf20bcc499a0440278eaa4c73d0ac099e0f7fedac75a65df778,1445040
+data/eval/eval-small-00.bin,eval 实例,no,yes,自研,90e0ddec4828afb14f7bb84f848ce52647ffe89e50aa15d7b04063abb9007121,845040
+data/eval/eval-small-01.bin,eval 实例,no,yes,自研,015acfeee607d92b2ded266a5e93ecbb4d67a163937786056498c09b64822c13,845040
+data/eval/eval-small-02.bin,eval 实例,no,yes,自研,2bfacaa6d5efa52e27ae8ac83cc6c930252d8cd1e0265722f32f113335e5b61d,845040
+data/eval/eval-small-03.bin,eval 实例,no,yes,自研,99f1e217f0a4563041b3f1d25efbd8e52e1e8e1653963e8c7e20c2e16fc5d022,845040
+data/eval/eval-small-04.bin,eval 实例,no,yes,自研,fab5986a5f378a4b14b78fe2676106fe5084cf90230b202519d96d9f195434fb,845040
+data/eval/eval-small-05.bin,eval 实例,no,yes,自研,4b9c761bd8bb134af2eb77b5d3bb3a598828b6900ec13e1e41c650676a6ad67b,845040
+data/eval/eval-small-06.bin,eval 实例,no,yes,自研,68aeec9e4782e9c8bd4f903eee3b9d141a31e932d757f20d01cfe594715e06e8,845040
+data/eval/eval-small-07.bin,eval 实例,no,yes,自研,a6833ea8358964dd7339741ff07b8733f38686ae2c4661703f1dd02321a7e6a0,845040
+data/eval/eval-small-08.bin,eval 实例,no,yes,自研,175198ebab0faa985d6766310a08c1998e35c9bd88be46c43e8f88dda117773a,845040
+data/eval/eval-small-09.bin,eval 实例,no,yes,自研,292b4f499ebf71c917d8236778c6147903fc4d39abd8ee343bafb42ad0e1d99e,845040
+solution/solve.sh,四态入口,no,yes,自研,3520b8c828a03fb21c459f0eec5e49bc9cea331dd4ff635fdcb37acba1eaafc1,829

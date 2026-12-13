@@ -1,0 +1,2 @@
+instance,variant,n,t,repeats,median_ms,mean_ms,min_ms,max_ms,cv
+train/train-large-00.bin,upper,256,160,9,12.899582,13.987330666666667,12.457635,16.804056,0.11377433978349041

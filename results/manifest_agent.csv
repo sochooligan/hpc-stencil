@@ -1,0 +1,28 @@
+path,role,agent_image,verifier_image,source,sha256,bytes
+src/w1_io.cpp,5 文件/四阶段,yes,yes,自研,15ca4627c4baab85085f1c5110d7d15e2a13628add822d07b0d584eaa3bd1459,1609
+src/w2_layout.cpp,5 文件/四阶段,yes,yes,自研,49abe1f4a627da44a110e8b78e0164344df0c2669e6efb008d8adaabe8ebf1e5,961
+src/w3_stencil.cpp,5 文件/四阶段,yes,yes,自研,50cc0b95198acb67d96d678950c38f894770301c6b6cd5a07213776c97f3bd4f,801
+src/w4_boundary.cpp,5 文件/四阶段,yes,yes,自研,7d5fd6f42a8108b5096f3de1d65e12eb7f98a043820e23b49be479704742237c,2178
+src/w5_temporal.cpp,5 文件/四阶段,yes,yes,自研,1aee847a304f5bce6ee7ce104ce87c49d2363be0dfca33fa22bd44b93752cc96,603
+include/stencil.h,共享头/脚手架,yes,yes,自研,99bac1e03ba43b252620015006bda04a3388b93d431305e7679f340b6086382d,4203
+Makefile,构建脚本,yes,yes,自研,edf20e6b0cd5e64945ad10ba9a158fd7accf00418d25e3bd61bfc2530590f438,346
+data/visible/visible-large-00.bin,visible 实例,yes,yes,自研,ed14bb9db51c814b0d4e4ed7a8f3ebe86612b8e08ec3786e639bf1a87ba7fef4,1411240
+data/visible/visible-large-01.bin,visible 实例,yes,yes,自研,e1d8834f05b54ddde522d45bc9b721c1ae3838ccd282e9537ffe5311a41b8712,1411240
+data/visible/visible-large-02.bin,visible 实例,yes,yes,自研,620aab8748c98f3d37f775fa69b37dd6065107a56d11f7b6fb5416ccfbb119d6,1411240
+data/visible/visible-large-03.bin,visible 实例,yes,yes,自研,ba7a8f8664cb45b6a6443558a4dbbe67835d9766b4f5303c6500c59315146ade,1411240
+data/visible/visible-large-04.bin,visible 实例,yes,yes,自研,04e013fd7432acc5ab35b04f68f243575b5d159c894e627e5e6d4f99b8360e10,1411240
+data/visible/visible-large-05.bin,visible 实例,yes,yes,自研,1bda570a0dc0006d96e4eea6498510df317b136b3911cb5ea68d75f0e0b1f871,1411240
+data/visible/visible-medium-00.bin,visible 实例,yes,yes,自研,33fdc7ed1fb209a3cec502b2f87ce44d7ea433c9825079dc7757cc8d3b5eb4ea,924840
+data/visible/visible-medium-01.bin,visible 实例,yes,yes,自研,4d873ea9bae0d9314e2c192a6701134abbdee2aa40eb2175c9616e7b16605318,924840
+data/visible/visible-medium-02.bin,visible 实例,yes,yes,自研,ecc8f7d2e9c4f77d1db41c416094efb744508bb58216a2b0ea7e57d1b9a5df2c,924840
+data/visible/visible-medium-03.bin,visible 实例,yes,yes,自研,51c8ebafe1b2e5216e0848159990e1a688c4142281fc8e3ef3a20f177b962712,924840
+data/visible/visible-medium-04.bin,visible 实例,yes,yes,自研,cda2106f00caa2eaf88cd532809234436cdfe67c4cbefd2310494e5ddfc6a6e9,924840
+data/visible/visible-medium-05.bin,visible 实例,yes,yes,自研,2173bef2ca89895927b932ee08ec57bd633fe50409a88a18256f39099cac092c,924840
+data/visible/visible-medium-06.bin,visible 实例,yes,yes,自研,8435e33845edd5fc41bcd85bbdde79a7d26f5b9e84c3ba69be3b017b5457fd26,924840
+data/visible/visible-small-00.bin,visible 实例,yes,yes,自研,d8b7e94a5f76626618cb642f803022f6fec5882f76e5ec466787684b4511759b,540840
+data/visible/visible-small-01.bin,visible 实例,yes,yes,自研,8ee7da504c7a054122784a7ef02f42be2a9684836fca9d186ee435dd27299a6a,540840
+data/visible/visible-small-02.bin,visible 实例,yes,yes,自研,74680fdb0e84db9e14e3596c608c5ca8b13270191e90ad21a0b02b332cb8266a,540840
+data/visible/visible-small-03.bin,visible 实例,yes,yes,自研,617262321f24fb0041c89c99af96e7485d514bbc79a25aba6a84c5f86bb85388,540840
+data/visible/visible-small-04.bin,visible 实例,yes,yes,自研,d3d61f075af649c6121b4f8d0faaae196b6d77a3b07f6087ececc811136376bc,540840
+data/visible/visible-small-05.bin,visible 实例,yes,yes,自研,43d673d3f17901d8e585a47f4998c18ce8e548cd7888d1d426df1858d3149e60,540840
+data/visible/visible-small-06.bin,visible 实例,yes,yes,自研,4db713f440ea57c9488c43a2859a776343baeb613e421852339c116aa6c853c6,540840

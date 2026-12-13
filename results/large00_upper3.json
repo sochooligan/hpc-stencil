@@ -1,0 +1,38 @@
+[
+  {
+    "instance": "train/train-large-00.bin",
+    "variant": "baseline",
+    "n": 256,
+    "t": 160,
+    "repeats": 9,
+    "median_ms": 27.043206,
+    "mean_ms": 26.670857666666667,
+    "min_ms": 24.191,
+    "max_ms": 28.934834,
+    "cv": 0.0657168938818573
+  },
+  {
+    "instance": "train/train-large-00.bin",
+    "variant": "reference",
+    "n": 256,
+    "t": 160,
+    "repeats": 9,
+    "median_ms": 9.918049,
+    "mean_ms": 11.367731,
+    "min_ms": 9.477734,
+    "max_ms": 15.897951,
+    "cv": 0.20343834464180957
+  },
+  {
+    "instance": "train/train-large-00.bin",
+    "variant": "upper",
+    "n": 256,
+    "t": 160,
+    "repeats": 9,
+    "median_ms": 9.386404,
+    "mean_ms": 10.726505555555555,
+    "min_ms": 9.122706,
+    "max_ms": 14.162729,
+    "cv": 0.19257014433998776
+  }
+]

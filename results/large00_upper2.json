@@ -1,0 +1,14 @@
+[
+  {
+    "instance": "train/train-large-00.bin",
+    "variant": "upper",
+    "n": 256,
+    "t": 160,
+    "repeats": 9,
+    "median_ms": 12.899582,
+    "mean_ms": 13.987330666666667,
+    "min_ms": 12.457635,
+    "max_ms": 16.804056,
+    "cv": 0.11377433978349041
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "instance": "eval/eval-medium-00.bin",
+    "variant": "baseline",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 8.066945,
+    "mean_ms": 8.830137444444444,
+    "min_ms": 7.817489,
+    "max_ms": 11.648622,
+    "cv": 0.1555401303373648
+  },
+  {
+    "instance": "eval/eval-medium-00.bin",
+    "variant": "reference",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 5.164662,
+    "mean_ms": 5.7956185555555555,
+    "min_ms": 4.440329,
+    "max_ms": 8.199036,
+    "cv": 0.23629120459033584
+  },
+  {
+    "instance": "eval/eval-medium-00.bin",
+    "variant": "upper",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 4.505455,
+    "mean_ms": 4.4576373333333335,
+    "min_ms": 4.209593,
+    "max_ms": 4.61877,
+    "cv": 0.02826843992568072
+  },
+  {
+    "instance": "eval/eval-medium-01.bin",
+    "variant": "baseline",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 8.642072,
+    "mean_ms": 9.082181222222223,
+    "min_ms": 8.340883,
+    "max_ms": 11.145783,
+    "cv": 0.11220154480161547
+  },
+  {
+    "instance": "eval/eval-medium-01.bin",
+    "variant": "reference",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 5.100327,
+    "mean_ms": 5.144922444444444,
+    "min_ms": 4.973271,
+    "max_ms": 5.373634,
+    "cv": 0.026805966315877665
+  },
+  {
+    "instance": "eval/eval-medium-01.bin",
+    "variant": "upper",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 5.154718,
+    "mean_ms": 5.9341056666666665,
+    "min_ms": 4.638701,
+    "max_ms": 7.895859,
+    "cv": 0.21752900177849346
+  },
+  {
+    "instance": "eval/eval-medium-02.bin",
+    "variant": "baseline",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 8.580908,
+    "mean_ms": 9.273033,
+    "min_ms": 8.031573,
+    "max_ms": 13.040963,
+    "cv": 0.16797035621513118
+  },
+  {
+    "instance": "eval/eval-medium-02.bin",
+    "variant": "reference",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 4.925098,
+    "mean_ms": 4.94032288888889,
+    "min_ms": 4.663096,
+    "max_ms": 5.2376,
+    "cv": 0.02935630297085502
+  },
+  {
+    "instance": "eval/eval-medium-02.bin",
+    "variant": "upper",
+    "n": 160,
+    "t": 100,
+    "repeats": 9,
+    "median_ms": 4.678636,
+    "mean_ms": 5.516616444444444,
+    "min_ms": 4.403542,
+    "max_ms": 8.348085,
+    "cv": 0.23861172270340955
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "instance": "train/train-medium-00.bin",
+    "variant": "baseline",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 5.739327,
+    "mean_ms": 6.238187111111111,
+    "min_ms": 5.424973,
+    "max_ms": 9.189514,
+    "cv": 0.18772807954946266
+  },
+  {
+    "instance": "train/train-medium-00.bin",
+    "variant": "reference",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 3.967487,
+    "mean_ms": 4.713242222222222,
+    "min_ms": 3.846462,
+    "max_ms": 7.332939,
+    "cv": 0.2364444410952021
+  },
+  {
+    "instance": "train/train-medium-00.bin",
+    "variant": "upper",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 4.817461,
+    "mean_ms": 5.138251666666666,
+    "min_ms": 4.79453,
+    "max_ms": 7.547852,
+    "cv": 0.16595992339394094
+  },
+  {
+    "instance": "train/train-medium-01.bin",
+    "variant": "baseline",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 7.669888,
+    "mean_ms": 7.34637311111111,
+    "min_ms": 5.449285,
+    "max_ms": 8.490534,
+    "cv": 0.11562149744615255
+  },
+  {
+    "instance": "train/train-medium-01.bin",
+    "variant": "reference",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 3.828515,
+    "mean_ms": 3.915223777777778,
+    "min_ms": 3.735434,
+    "max_ms": 4.164499,
+    "cv": 0.042898599117977665
+  },
+  {
+    "instance": "train/train-medium-01.bin",
+    "variant": "upper",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 3.904858,
+    "mean_ms": 4.349419888888889,
+    "min_ms": 3.610104,
+    "max_ms": 5.790589,
+    "cv": 0.16581549009687302
+  },
+  {
+    "instance": "train/train-medium-02.bin",
+    "variant": "baseline",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 5.61593,
+    "mean_ms": 5.959827444444445,
+    "min_ms": 5.454579,
+    "max_ms": 7.522451,
+    "cv": 0.12217852454656739
+  },
+  {
+    "instance": "train/train-medium-02.bin",
+    "variant": "reference",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 4.056187,
+    "mean_ms": 4.328510888888889,
+    "min_ms": 3.689489,
+    "max_ms": 5.575615,
+    "cv": 0.14916901555976417
+  },
+  {
+    "instance": "train/train-medium-02.bin",
+    "variant": "upper",
+    "n": 128,
+    "t": 80,
+    "repeats": 9,
+    "median_ms": 3.880262,
+    "mean_ms": 4.788272666666667,
+    "min_ms": 3.714705,
+    "max_ms": 7.251254,
+    "cv": 0.2816601857114407
+  }
+]

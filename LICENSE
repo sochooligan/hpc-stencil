@@ -1,0 +1,23 @@
+Copyright (c) 2026 Alibaba Group Holding Limited
+
+All rights reserved.
+
+This software and its accompanying data were independently developed for an
+internal optimization benchmark. Use is limited to Qwen post-training and
+internal evaluation. No warranty of any kind is provided; the software is
+supplied "as is", without even the implied warranty of merchantability or
+fitness for a particular purpose.
+
+The physical model and the semantics of the boundary conditions and source
+terms are informed by the upstream gpu-rodinia project. No upstream source
+code is copied into this package. The upstream project is distributed under a
+BSD-style license (Copyright (c) 2008-2011 University of Virginia) that
+includes a non-endorsement condition. That condition is reproduced in NOTICE
+and remains in force for any upstream-derived material.
+
+The names of the University of Virginia, its Department of Computer Science,
+and its contributors may not be used to endorse or promote this software.
+
+VERIFIER-SIDE NOTICE: this file and NOTICE contain upstream provenance. They
+must not be copied into the agent-visible package or into any file exposed to
+the solving model.
